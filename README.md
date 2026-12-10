@@ -1,4 +1,8 @@
-## Hi there 👋
+# Hi,i am Vartika
+First time user,a first year(also,first sem) student
+SRM Institute of Science and Technology
+Learning C programming
+Dream:To become a founder
 
 <!--
 **codewithvartikaa/codewithvartikaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
